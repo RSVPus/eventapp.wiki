@@ -16,3 +16,7 @@ The ability to create a list where attendees can _"pitch in"_ things for a speci
 ***
 
 **In-app purchases**
+
+***
+Be able to pay the fare for the event in the case of the event being a paid event.
+When the user pays for the fare, a QR code is created for he or she to be shown at the entrance of the event.
